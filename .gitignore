@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+backend/data/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.install-temp/

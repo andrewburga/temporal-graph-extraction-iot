@@ -1,0 +1,8 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9,<1
+pandas>=2.2,<4
+numpy>=1.26,<3
+scikit-learn>=1.5,<2
+torch>=2.4,<3
+torch-geometric>=2.6,<3
